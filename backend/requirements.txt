@@ -1,0 +1,7 @@
+# What the tests need, besides ocudu (README.md) and `tcpdump`, which reads every capture and is a system package.
+numpy>=1.24
+pybind11>=2.12
+pytest>=7.4
+pytest-xdist>=3.6
+# Reads the captures too, and shares no code with us.
+scapy>=2.5

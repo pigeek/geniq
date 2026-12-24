@@ -1,0 +1,4 @@
+# Nothing here is installed: the tests run from this folder. README.md has the setup.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

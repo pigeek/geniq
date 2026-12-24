@@ -1,0 +1,16 @@
+# Allowlist: the image needs only the frontend and the Rust generator's sources. Everything else
+# (rx/target alone is ~1.7 GB) stays out of the build context.
+*
+!package.json
+!package-lock.json
+!index.html
+!vite.config.ts
+!tsconfig.json
+!tsconfig.app.json
+!tsconfig.node.json
+!public
+!src
+!tx
+tx/target
+!rx/src/ldpc_tables.rs
+!rx/src/polar_tables.rs

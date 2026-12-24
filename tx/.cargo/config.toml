@@ -1,0 +1,3 @@
+# Every current browser has 128-bit SIMD. src/generator/browser.ts asks for it before generating.
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

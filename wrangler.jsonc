@@ -1,0 +1,13 @@
+// The public site: `npm run deploy` uploads dist/ to Cloudflare. Only files are served, no code runs there.
+{
+  "$schema": "https://unpkg.com/wrangler@4.176.2/config-schema.json",
+  "name": "geniq",
+  "compatibility_date": "2026-12-22",
+  "assets": { "directory": "./dist" },
+  // Cloudflare makes the DNS record and the certificate itself.
+  "routes": [{ "pattern": "geniq.021forge.com", "custom_domain": true }],
+  // No second public address on workers.dev.
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false
+}

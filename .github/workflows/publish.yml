@@ -1,0 +1,39 @@
+# Every push to main is checked, built and published at https://geniq.021forge.com. If anything fails, the site stays as it is.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, never stopped halfway. Of those that wait, GitHub keeps the newest.
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    # A fork has no site to publish.
+    if: github.repository == 'pigeek/geniq'
+    # GitHub's computer, not one of our own: in a public repository, others could run their code on ours.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      # The version is in rust-toolchain.toml.
+      - run: rustup toolchain install
+      - run: npm ci
+      # The signal was tested before the commit, if it changed: scripts/check.mjs
+      - run: npm run check
+      - run: npm run licenses
+      - run: npm run build
+      # Only this step gets the token.
+      - run: node scripts/publish.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

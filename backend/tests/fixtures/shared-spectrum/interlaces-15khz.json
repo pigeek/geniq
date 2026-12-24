@@ -1,0 +1,1480 @@
+{
+  "$schema": "geniq.waveform",
+  "schemaVersion": "2.2.0",
+  "generator": {
+    "name": "geniq"
+  },
+  "waveform": {
+    "config": {
+      "id": "wf-1",
+      "name": "Interlaces at 15 kHz",
+      "duplexMode": "TDD",
+      "mu": 0,
+      "cyclicPrefix": "normal",
+      "bandwidthMHz": 40,
+      "nRB": 216,
+      "pci": 333,
+      "carrierFreqMHz": 5500.02,
+      "offsetToCarrier": 3,
+      "ssbPowerDbm": 20,
+      "pointAMHz": 5480.040000000001,
+      "tddPattern": {
+        "periodicityMs": 5,
+        "nrofDownlinkSlots": 1,
+        "nrofDownlinkSymbols": 0,
+        "nrofUplinkSlots": 4,
+        "nrofUplinkSymbols": 0
+      },
+      "sharedSpectrum": {
+        "guardBandsUl": [
+          [
+            105,
+            8
+          ]
+        ]
+      }
+    },
+    "bwps": [
+      {
+        "id": "bwp-DL",
+        "label": "Initial DL BWP",
+        "link": "DL",
+        "startRb": 0,
+        "numRb": 216,
+        "mu": 0,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      },
+      {
+        "id": "bwp-UL",
+        "label": "Initial UL BWP",
+        "link": "UL",
+        "startRb": 0,
+        "numRb": 216,
+        "mu": 0,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      }
+    ],
+    "coresets": [
+      {
+        "id": "coreset-1",
+        "bwpId": "bwp-DL",
+        "startRb": 3,
+        "numRb": 48,
+        "params": {
+          "coresetId": 1,
+          "coresetDuration": 2,
+          "freqDomainResources": "",
+          "cceRegMappingType": "interleaved",
+          "regBundleSize": 6,
+          "interleaverSize": 2,
+          "shiftIndex": 0,
+          "precoderGranularity": "sameAsREG-bundle",
+          "pdcchDmrsScramblingId": ""
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "slot-21",
+        "index": 0,
+        "direction": "D",
+        "allocations": [
+          {
+            "id": "pdcch-1",
+            "type": "PDCCH",
+            "bwpId": "bwp-DL",
+            "startSymbol": 0,
+            "numSymbols": 2,
+            "startRb": 3,
+            "numRb": 48,
+            "params": {
+              "coresetId": 1,
+              "coresetDuration": 2,
+              "freqDomainResources": "",
+              "coresetRb": 48,
+              "cceRegMappingType": "interleaved",
+              "regBundleSize": 6,
+              "interleaverSize": 2,
+              "shiftIndex": 0,
+              "precoderGranularity": "sameAsREG-bundle",
+              "pdcchDmrsScramblingId": "",
+              "searchSpaceId": 1,
+              "searchSpaceType": "ue-Specific",
+              "monitoringPeriodicitySlots": 1,
+              "monitoringOffsetSlots": 0,
+              "monitoringSymbolsInSlot": "8000",
+              "searchSpaceDuration": 1,
+              "nrofCandidatesAL1": 0,
+              "nrofCandidatesAL2": 0,
+              "nrofCandidatesAL4": 1,
+              "nrofCandidatesAL8": 0,
+              "nrofCandidatesAL16": 0,
+              "aggregationLevel": 4,
+              "cceStart": 0,
+              "dciFormat": "0_1",
+              "dciContent": "grant",
+              "dciGranularity": 1,
+              "dciRnti": 1,
+              "dciBits": "",
+              "dciSize": 0,
+              "powerControlOffsetSsDb": 0
+            },
+            "coresetId": "coreset-1"
+          },
+          {
+            "id": "pdcch-2",
+            "type": "PDCCH",
+            "bwpId": "bwp-DL",
+            "startSymbol": 0,
+            "numSymbols": 2,
+            "startRb": 3,
+            "numRb": 48,
+            "params": {
+              "coresetId": 1,
+              "coresetDuration": 2,
+              "freqDomainResources": "",
+              "coresetRb": 48,
+              "cceRegMappingType": "interleaved",
+              "regBundleSize": 6,
+              "interleaverSize": 2,
+              "shiftIndex": 0,
+              "precoderGranularity": "sameAsREG-bundle",
+              "pdcchDmrsScramblingId": "",
+              "searchSpaceId": 1,
+              "searchSpaceType": "ue-Specific",
+              "monitoringPeriodicitySlots": 1,
+              "monitoringOffsetSlots": 0,
+              "monitoringSymbolsInSlot": "8000",
+              "searchSpaceDuration": 1,
+              "nrofCandidatesAL1": 0,
+              "nrofCandidatesAL2": 0,
+              "nrofCandidatesAL4": 1,
+              "nrofCandidatesAL8": 0,
+              "nrofCandidatesAL16": 0,
+              "aggregationLevel": 4,
+              "cceStart": 4,
+              "dciFormat": "0_1",
+              "dciContent": "grant",
+              "dciGranularity": 1,
+              "dciRnti": 1,
+              "dciBits": "",
+              "dciSize": 0,
+              "powerControlOffsetSsDb": 0
+            },
+            "coresetId": "coreset-1"
+          }
+        ]
+      },
+      {
+        "id": "slot-22",
+        "index": 1,
+        "direction": "U",
+        "allocations": [
+          {
+            "id": "pusch-1",
+            "type": "PUSCH",
+            "bwpId": "bwp-UL",
+            "startSymbol": 0,
+            "numSymbols": 14,
+            "startRb": 0,
+            "numRb": 216,
+            "params": {
+              "rnti": 700,
+              "nIdPusch": "",
+              "harqProcess": 0,
+              "rv": 0,
+              "ndi": true,
+              "priorityIndex": 0,
+              "rateMatching": "full",
+              "maxMimoLayers": 4,
+              "repetitionType": "A",
+              "nominalSymbols": "",
+              "slotsPerBlock": 1,
+              "occasion": 0,
+              "mcs": 9,
+              "mcsTable": "64QAM",
+              "transformPrecoding": false,
+              "pi2Bpsk": false,
+              "numLayers": 1,
+              "xOverhead": 0,
+              "mappingType": "A",
+              "dmrsTypeAPosition": 2,
+              "dmrsType": 1,
+              "dmrsAddPos": 1,
+              "dmrsMaxLength": 1,
+              "dmrsFrontLoad": 2,
+              "dmrsCdmGroups": 2,
+              "dmrsPorts": "",
+              "nSCID": 0,
+              "lowPaprDmrs": false,
+              "dmrsScramblingId0": "",
+              "dmrsScramblingId1": "",
+              "nPuschIdentity": "",
+              "dmrsSequenceHopping": "neither",
+              "ptrsEnabled": false,
+              "ptrsTimeDensity": 1,
+              "ptrsFreqDensity": 2,
+              "ptrsReOffset": 0,
+              "ptrsPorts": 1,
+              "ptrsAssociation": 0,
+              "ptrsPower": 0,
+              "ptrsGroups": "2x2",
+              "resourceAllocation": 2,
+              "interlaces": "0011000000",
+              "rbgConfig": 1,
+              "rbgBitmap": "",
+              "freqHopping": false,
+              "secondHopPrb": 0,
+              "txScheme": "nonCodebook",
+              "firstTxPort": 0,
+              "numAntennaPorts": 1,
+              "tpmi": 0,
+              "uciOnPusch": false,
+              "ulSch": true,
+              "harqAckBitLen": 0,
+              "harqAckOtherBitLen": 0,
+              "csiPart1BitLen": 0,
+              "csiPart2BitLen": 0,
+              "uciPayload": "",
+              "betaOffsetHarqAck": 11,
+              "betaOffsetHarqAckOther": 11,
+              "betaOffsetCsi1": 13,
+              "betaOffsetCsi2": 13,
+              "alphaScaling": 1,
+              "cgUci": false,
+              "cgHarqProcesses": 16,
+              "cotSharingBits": 0,
+              "cotSharing": 0,
+              "betaOffsetCgUci": 11,
+              "powerControlOffsetSsDb": 0,
+              "data": ""
+            },
+            "scheduledBy": "pdcch-1"
+          }
+        ]
+      },
+      {
+        "id": "slot-23",
+        "index": 2,
+        "direction": "U",
+        "allocations": [
+          {
+            "id": "pusch-2",
+            "type": "PUSCH",
+            "bwpId": "bwp-UL",
+            "startSymbol": 0,
+            "numSymbols": 14,
+            "startRb": 113,
+            "numRb": 103,
+            "params": {
+              "rnti": 701,
+              "nIdPusch": "",
+              "harqProcess": 0,
+              "rv": 0,
+              "ndi": true,
+              "priorityIndex": 0,
+              "rateMatching": "full",
+              "maxMimoLayers": 4,
+              "repetitionType": "A",
+              "nominalSymbols": "",
+              "slotsPerBlock": 1,
+              "occasion": 0,
+              "mcs": 11,
+              "mcsTable": "64QAM",
+              "transformPrecoding": false,
+              "pi2Bpsk": false,
+              "numLayers": 1,
+              "xOverhead": 0,
+              "mappingType": "A",
+              "dmrsTypeAPosition": 2,
+              "dmrsType": 1,
+              "dmrsAddPos": 1,
+              "dmrsMaxLength": 1,
+              "dmrsFrontLoad": 2,
+              "dmrsCdmGroups": 2,
+              "dmrsPorts": "",
+              "nSCID": 0,
+              "lowPaprDmrs": false,
+              "dmrsScramblingId0": "",
+              "dmrsScramblingId1": "",
+              "nPuschIdentity": "",
+              "dmrsSequenceHopping": "neither",
+              "ptrsEnabled": false,
+              "ptrsTimeDensity": 1,
+              "ptrsFreqDensity": 2,
+              "ptrsReOffset": 0,
+              "ptrsPorts": 1,
+              "ptrsAssociation": 0,
+              "ptrsPower": 0,
+              "ptrsGroups": "2x2",
+              "resourceAllocation": 2,
+              "interlaces": "0100001000",
+              "rbgConfig": 1,
+              "rbgBitmap": "",
+              "freqHopping": false,
+              "secondHopPrb": 0,
+              "txScheme": "nonCodebook",
+              "firstTxPort": 0,
+              "numAntennaPorts": 1,
+              "tpmi": 0,
+              "uciOnPusch": false,
+              "ulSch": true,
+              "harqAckBitLen": 0,
+              "harqAckOtherBitLen": 0,
+              "csiPart1BitLen": 0,
+              "csiPart2BitLen": 0,
+              "uciPayload": "",
+              "betaOffsetHarqAck": 11,
+              "betaOffsetHarqAckOther": 11,
+              "betaOffsetCsi1": 13,
+              "betaOffsetCsi2": 13,
+              "alphaScaling": 1,
+              "cgUci": false,
+              "cgHarqProcesses": 16,
+              "cotSharingBits": 0,
+              "cotSharing": 0,
+              "betaOffsetCgUci": 11,
+              "powerControlOffsetSsDb": 0,
+              "data": ""
+            },
+            "scheduledBy": "pdcch-2"
+          }
+        ]
+      },
+      {
+        "id": "slot-24",
+        "index": 3,
+        "direction": "U",
+        "allocations": [
+          {
+            "id": "pucch-3",
+            "type": "PUCCH",
+            "bwpId": "bwp-UL",
+            "startSymbol": 13,
+            "numSymbols": 1,
+            "startRb": 0,
+            "numRb": 105,
+            "params": {
+              "format": 0,
+              "rnti": 702,
+              "firstTxPort": 0,
+              "freqHopping": false,
+              "secondHopPrb": 0,
+              "interlaced": true,
+              "interlaces": "0000000001",
+              "groupHopping": "neither",
+              "hoppingId": "",
+              "initialCyclicShift": 0,
+              "timeDomainOCC": 0,
+              "occLength": 2,
+              "interlaceOcc": 1,
+              "occIndex": 0,
+              "addDmrs": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "nIdPucchScrambling": "",
+              "nIdPucchDmrs": "",
+              "harqAckBitLen": 1,
+              "srBitLen": 0,
+              "csiPart1BitLen": 0,
+              "csiPart2BitLen": 0,
+              "harqAckLowBitLen": 0,
+              "maxCodeRate": 0.25,
+              "maxCodeRateLow": 0.25,
+              "uciPayload": "",
+              "powerControlOffsetSsDb": 0
+            }
+          },
+          {
+            "id": "pucch-4",
+            "type": "PUCCH",
+            "bwpId": "bwp-UL",
+            "startSymbol": 0,
+            "numSymbols": 14,
+            "startRb": 113,
+            "numRb": 103,
+            "params": {
+              "format": 1,
+              "rnti": 703,
+              "firstTxPort": 0,
+              "freqHopping": false,
+              "secondHopPrb": 0,
+              "interlaced": true,
+              "interlaces": "0000100000",
+              "groupHopping": "enable",
+              "hoppingId": "",
+              "initialCyclicShift": 0,
+              "timeDomainOCC": 0,
+              "occLength": 2,
+              "interlaceOcc": 1,
+              "occIndex": 0,
+              "addDmrs": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "nIdPucchScrambling": "",
+              "nIdPucchDmrs": "",
+              "harqAckBitLen": 1,
+              "srBitLen": 0,
+              "csiPart1BitLen": 0,
+              "csiPart2BitLen": 0,
+              "harqAckLowBitLen": 0,
+              "maxCodeRate": 0.25,
+              "maxCodeRateLow": 0.25,
+              "uciPayload": "",
+              "powerControlOffsetSsDb": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "slot-25",
+        "index": 4,
+        "direction": "U",
+        "allocations": [
+          {
+            "id": "pucch-5",
+            "type": "PUCCH",
+            "bwpId": "bwp-UL",
+            "startSymbol": 0,
+            "numSymbols": 14,
+            "startRb": 113,
+            "numRb": 103,
+            "params": {
+              "format": 3,
+              "rnti": 704,
+              "firstTxPort": 0,
+              "freqHopping": false,
+              "secondHopPrb": 0,
+              "interlaced": true,
+              "interlaces": "0010000100",
+              "groupHopping": "neither",
+              "hoppingId": "",
+              "initialCyclicShift": 0,
+              "timeDomainOCC": 0,
+              "occLength": 2,
+              "interlaceOcc": 1,
+              "occIndex": 0,
+              "addDmrs": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "nIdPucchScrambling": "",
+              "nIdPucchDmrs": "",
+              "harqAckBitLen": 300,
+              "srBitLen": 0,
+              "csiPart1BitLen": 0,
+              "csiPart2BitLen": 0,
+              "harqAckLowBitLen": 0,
+              "maxCodeRate": 0.08,
+              "maxCodeRateLow": 0.25,
+              "uciPayload": "",
+              "powerControlOffsetSsDb": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "slot-26",
+        "index": 5,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-27",
+        "index": 6,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-28",
+        "index": 7,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-29",
+        "index": 8,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-30",
+        "index": 9,
+        "direction": "U",
+        "allocations": []
+      }
+    ],
+    "ssb": {
+      "enabled": false,
+      "periodicityMs": 20,
+      "ssbCase": "C",
+      "startRb": 126,
+      "betaPssDb": 0,
+      "kSsb": 0
+    },
+    "si": {
+      "sib1": {
+        "enabled": false,
+        "coreset0": {
+          "muxPattern": 1,
+          "nSymb": 1,
+          "nRb": 96,
+          "rbOffset": 10
+        },
+        "searchSpace0": {
+          "O": 2,
+          "M": 1,
+          "firstSymbol": 0,
+          "nSlots": 1
+        },
+        "settings": {
+          "mcc": "001",
+          "mnc": "01",
+          "trackingAreaCode": 1,
+          "cellIdentity": 1,
+          "minLevelDbm": -140,
+          "pagingCycle": 128,
+          "pagingFrames": "oneT",
+          "pagingOccasions": 1,
+          "pucchResource": 0,
+          "preamblePowerDbm": -100,
+          "semiStaticPeriodMs": 10
+        },
+        "content": {
+          "sib": "SIB1",
+          "dataHex": ""
+        },
+        "template": {
+          "slotOffsetInWindow": 0,
+          "pdcch": {
+            "aggregationLevel": 4
+          },
+          "pdsch": {
+            "startRb": 0,
+            "numRb": 24,
+            "mcs": 5,
+            "mcsTable": "64QAM"
+          }
+        },
+        "overrides": {}
+      },
+      "messages": []
+    },
+    "prach": {
+      "enabled": true,
+      "configurationIndex": 101,
+      "scsKhz": 15,
+      "sequenceLength": 1151,
+      "msg1FrequencyStart": 2,
+      "msg1Fdm": 2,
+      "rootSequenceIndex": 77,
+      "zeroCorrelationZoneConfig": 3,
+      "restrictedSetConfig": "unrestricted",
+      "preambleIndex": 9,
+      "powerControlOffsetSsDb": 0
+    }
+  },
+  "fapi": {
+    "cellConfig": {
+      "physCellId": 333,
+      "duplexMode": "TDD",
+      "SubcarrierSpacing": 15,
+      "mu": 0,
+      "CyclicPrefix": "normal",
+      "carrierBandwidthRb": 216,
+      "carrierBandwidthMHz": 40,
+      "absoluteFrequencyPointAMHz": 5480.040000000001,
+      "offsetToCarrier": 3,
+      "carrierCentreFrequencyMHz": 5500.02,
+      "dmrsTypeAPosition": 2,
+      "ssPbchBlockPowerDbm": 20,
+      "tddPattern": {
+        "periodicityMs": 5,
+        "nrofDownlinkSlots": 1,
+        "nrofDownlinkSymbols": 0,
+        "nrofUplinkSlots": 4,
+        "nrofUplinkSymbols": 0
+      },
+      "ssbConfig": {
+        "enabled": false,
+        "ssbPeriodicityMs": 20,
+        "ssbCase": "C",
+        "Lmax": 20,
+        "ssbPositionQcl": 8,
+        "ssbSubcarrierSpacing": 30,
+        "SsbSubcarrierOffset": 0,
+        "ssbOffsetPointA": 129,
+        "betaPssDb": 0,
+        "ssbPositionsInBurst": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "bwps": [
+        {
+          "bwpId": "bwp-DL",
+          "label": "Initial DL BWP",
+          "link": "DL",
+          "BWPStart": 0,
+          "BWPSize": 216,
+          "SubcarrierSpacing": 15,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 16774,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "bwp-UL",
+          "label": "Initial UL BWP",
+          "link": "UL",
+          "BWPStart": 0,
+          "BWPSize": 216,
+          "SubcarrierSpacing": 15,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 16774,
+          "isInitialBwp": true
+        }
+      ]
+    },
+    "slots": [
+      {
+        "SFN": 0,
+        "Slot": 0,
+        "absoluteSlot": 0,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 2,
+          "pdus": [
+            {
+              "pduType": "PDCCH",
+              "bwpId": "bwp-DL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "StartSymbolIndex": 0,
+              "DurationSymbols": 2,
+              "FreqDomainResource": "111111110000000000000000000000000000000000000",
+              "CceRegMappingType": "interleaved",
+              "RegBundleSize": 6,
+              "InterleaverSize": 2,
+              "ShiftIndex": 0,
+              "CoreSetType": "other",
+              "precoderGranularity": "sameAsREG-bundle",
+              "dmrsScramblingId": 333,
+              "searchSpace": {
+                "searchSpaceId": 1,
+                "searchSpaceType": "ue-Specific",
+                "monitoringSlotPeriodicity": 1,
+                "monitoringSlotOffset": 0,
+                "monitoringSymbolsWithinSlot": "8000",
+                "duration": 1,
+                "nrofCandidates": {
+                  "aggregationLevel1": 0,
+                  "aggregationLevel2": 0,
+                  "aggregationLevel4": 1,
+                  "aggregationLevel8": 0,
+                  "aggregationLevel16": 0
+                }
+              },
+              "dci": [
+                {
+                  "RNTI": 700,
+                  "ScramblingId": 333,
+                  "ScramblingRNTI": 0,
+                  "CceIndex": 0,
+                  "AggregationLevel": 4,
+                  "dciFormat": "0_1",
+                  "powerControlOffsetSSDb": 0,
+                  "PayloadSizeBits": 36,
+                  "Payload": "000110010000001001100000011000100001",
+                  "fields": [
+                    {
+                      "field": "Identifier for DCI formats",
+                      "value": "0 (UL)",
+                      "bits": 1
+                    },
+                    {
+                      "field": "Bandwidth part indicator",
+                      "value": "0",
+                      "bits": 0
+                    },
+                    {
+                      "field": "Freq-domain resource assignment",
+                      "value": "interlace 2, 3, RB set 0, 1",
+                      "bits": 8
+                    },
+                    {
+                      "field": "Time-domain resource assignment",
+                      "value": "row 0 → SLIV 27 (sym 0+14, 1 slot later)",
+                      "bits": 4
+                    },
+                    {
+                      "field": "Modulation and coding scheme",
+                      "value": "9 · QPSK · R=0.663",
+                      "bits": 5
+                    },
+                    {
+                      "field": "New data indicator",
+                      "value": "1",
+                      "bits": 1
+                    },
+                    {
+                      "field": "Redundancy version",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "HARQ process number",
+                      "value": "0",
+                      "bits": 4
+                    },
+                    {
+                      "field": "1st downlink assignment index",
+                      "value": "3 (no HARQ-ACK)",
+                      "bits": 2
+                    },
+                    {
+                      "field": "TPC command for scheduled PUSCH",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "SRS resource indicator",
+                      "value": "0 (1 resource(s))",
+                      "bits": 0
+                    },
+                    {
+                      "field": "Antenna port(s)",
+                      "value": "2 (port 0; 2 CDM group(s) w/o data)",
+                      "bits": 3
+                    },
+                    {
+                      "field": "SRS request",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "DMRS sequence initialization",
+                      "value": "0",
+                      "bits": 1
+                    },
+                    {
+                      "field": "UL-SCH indicator",
+                      "value": "1",
+                      "bits": 1
+                    },
+                    {
+                      "field": "ChannelAccess-CPext-CAPC",
+                      "value": "row 0 of 1 → entry 28 (Type 1, no extension, priority class 1)",
+                      "bits": 0
+                    },
+                    {
+                      "field": "CRC scrambled by",
+                      "value": "C-RNTI (0x02BC)"
+                    },
+                    {
+                      "field": "Payload size",
+                      "value": "36 bits + 24 CRC"
+                    },
+                    {
+                      "field": "TBS (est.)",
+                      "value": "8192 bits"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "pduType": "PDCCH",
+              "bwpId": "bwp-DL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "StartSymbolIndex": 0,
+              "DurationSymbols": 2,
+              "FreqDomainResource": "111111110000000000000000000000000000000000000",
+              "CceRegMappingType": "interleaved",
+              "RegBundleSize": 6,
+              "InterleaverSize": 2,
+              "ShiftIndex": 0,
+              "CoreSetType": "other",
+              "precoderGranularity": "sameAsREG-bundle",
+              "dmrsScramblingId": 333,
+              "searchSpace": {
+                "searchSpaceId": 1,
+                "searchSpaceType": "ue-Specific",
+                "monitoringSlotPeriodicity": 1,
+                "monitoringSlotOffset": 0,
+                "monitoringSymbolsWithinSlot": "8000",
+                "duration": 1,
+                "nrofCandidates": {
+                  "aggregationLevel1": 0,
+                  "aggregationLevel2": 0,
+                  "aggregationLevel4": 1,
+                  "aggregationLevel8": 0,
+                  "aggregationLevel16": 0
+                }
+              },
+              "dci": [
+                {
+                  "RNTI": 701,
+                  "ScramblingId": 333,
+                  "ScramblingRNTI": 0,
+                  "CceIndex": 4,
+                  "AggregationLevel": 4,
+                  "dciFormat": "0_1",
+                  "powerControlOffsetSSDb": 0,
+                  "PayloadSizeBits": 36,
+                  "Payload": "011100101011101011100000011000100001",
+                  "fields": [
+                    {
+                      "field": "Identifier for DCI formats",
+                      "value": "0 (UL)",
+                      "bits": 1
+                    },
+                    {
+                      "field": "Bandwidth part indicator",
+                      "value": "0",
+                      "bits": 0
+                    },
+                    {
+                      "field": "Freq-domain resource assignment",
+                      "value": "interlace 1, 6, RB set 1",
+                      "bits": 8
+                    },
+                    {
+                      "field": "Time-domain resource assignment",
+                      "value": "row 7 → SLIV 27 (sym 0+14, 2 slots later)",
+                      "bits": 4
+                    },
+                    {
+                      "field": "Modulation and coding scheme",
+                      "value": "11 · 16QAM · R=0.369",
+                      "bits": 5
+                    },
+                    {
+                      "field": "New data indicator",
+                      "value": "1",
+                      "bits": 1
+                    },
+                    {
+                      "field": "Redundancy version",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "HARQ process number",
+                      "value": "0",
+                      "bits": 4
+                    },
+                    {
+                      "field": "1st downlink assignment index",
+                      "value": "3 (no HARQ-ACK)",
+                      "bits": 2
+                    },
+                    {
+                      "field": "TPC command for scheduled PUSCH",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "SRS resource indicator",
+                      "value": "0 (1 resource(s))",
+                      "bits": 0
+                    },
+                    {
+                      "field": "Antenna port(s)",
+                      "value": "2 (port 0; 2 CDM group(s) w/o data)",
+                      "bits": 3
+                    },
+                    {
+                      "field": "SRS request",
+                      "value": "0",
+                      "bits": 2
+                    },
+                    {
+                      "field": "DMRS sequence initialization",
+                      "value": "0",
+                      "bits": 1
+                    },
+                    {
+                      "field": "UL-SCH indicator",
+                      "value": "1",
+                      "bits": 1
+                    },
+                    {
+                      "field": "ChannelAccess-CPext-CAPC",
+                      "value": "row 0 of 1 → entry 28 (Type 1, no extension, priority class 1)",
+                      "bits": 0
+                    },
+                    {
+                      "field": "CRC scrambled by",
+                      "value": "C-RNTI (0x02BD)"
+                    },
+                    {
+                      "field": "Payload size",
+                      "value": "36 bits + 24 CRC"
+                    },
+                    {
+                      "field": "TBS (est.)",
+                      "value": "4480 bits"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 1,
+        "absoluteSlot": 1,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 1,
+          "pdus": [
+            {
+              "pduType": "PUSCH",
+              "pduIndex": 0,
+              "bwpId": "bwp-UL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "RNTI": 700,
+              "targetCodeRate": 0.6630859375,
+              "qamModOrder": 2,
+              "modulation": "QPSK",
+              "mcsIndex": 9,
+              "rvIndex": 0,
+              "newDataIndicator": true,
+              "mcsTable": "64QAM",
+              "transformPrecoding": false,
+              "nIdPusch": 333,
+              "nrOfLayers": 1,
+              "nrOfAntennaPorts": 1,
+              "firstTxPort": 0,
+              "tpmi": null,
+              "ulDmrsSymbPos": "00100000000100",
+              "dmrsConfigType": 1,
+              "ulDmrsScramblingId": 333,
+              "ulDmrsScramblingId1": 333,
+              "SCID": 0,
+              "lowPaprDmrs": false,
+              "puschIdentity": 333,
+              "groupOrSequenceHopping": "neither",
+              "numDmrsCdmGrpsNoData": 2,
+              "dmrsPorts": 1,
+              "numFrontLoadDmrsSymbols": 1,
+              "mappingType": "A",
+              "resourceAlloc": 2,
+              "rbBitmap": "100000000110000000011000000001100000000110000000011000000001100000000110000000011000000001100000000110000000011000000001100000000110000000011000000001100000000110000000011000000001100000000110000000011000000001100000",
+              "rbgSize": 1,
+              "rbStart": 0,
+              "rbSize": 43,
+              "StartSymbolIndex": 0,
+              "NrOfSymbols": 14,
+              "frequencyHopping": false,
+              "secondHopPRB": 0,
+              "harqProcessId": 0,
+              "ulSchPresent": true,
+              "TBSize": 8192,
+              "numSlotsTBoMS": 1,
+              "slotOfTBoMS": 0,
+              "tbsLbrm": 0,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 1,
+          "pdus": [
+            {
+              "pduIndex": 0,
+              "CwIndex": 0,
+              "RNTI": 700,
+              "TBSize": 8192,
+              "payloadHex": null
+            }
+          ]
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 2,
+        "absoluteSlot": 2,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 1,
+          "pdus": [
+            {
+              "pduType": "PUSCH",
+              "pduIndex": 0,
+              "bwpId": "bwp-UL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "RNTI": 701,
+              "targetCodeRate": 0.369140625,
+              "qamModOrder": 4,
+              "modulation": "16QAM",
+              "mcsIndex": 11,
+              "rvIndex": 0,
+              "newDataIndicator": true,
+              "mcsTable": "64QAM",
+              "transformPrecoding": false,
+              "nIdPusch": 333,
+              "nrOfLayers": 1,
+              "nrOfAntennaPorts": 1,
+              "firstTxPort": 0,
+              "tpmi": null,
+              "ulDmrsSymbPos": "00100000000100",
+              "dmrsConfigType": 1,
+              "ulDmrsScramblingId": 333,
+              "ulDmrsScramblingId1": 333,
+              "SCID": 0,
+              "lowPaprDmrs": false,
+              "puschIdentity": 333,
+              "groupOrSequenceHopping": "neither",
+              "numDmrsCdmGrpsNoData": 2,
+              "dmrsPorts": 1,
+              "numFrontLoadDmrsSymbols": 1,
+              "mappingType": "A",
+              "resourceAlloc": 2,
+              "rbBitmap": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000010000100001000010000100001000010000100001000010000100001000010000100001000010000100001000010000100",
+              "rbgSize": 1,
+              "rbStart": 0,
+              "rbSize": 21,
+              "StartSymbolIndex": 0,
+              "NrOfSymbols": 14,
+              "frequencyHopping": false,
+              "secondHopPRB": 0,
+              "harqProcessId": 0,
+              "ulSchPresent": true,
+              "TBSize": 4480,
+              "numSlotsTBoMS": 1,
+              "slotOfTBoMS": 0,
+              "tbsLbrm": 0,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 1,
+          "pdus": [
+            {
+              "pduIndex": 0,
+              "CwIndex": 0,
+              "RNTI": 701,
+              "TBSize": 4480,
+              "payloadHex": null
+            }
+          ]
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 3,
+        "absoluteSlot": 3,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 2,
+          "pdus": [
+            {
+              "pduType": "PUCCH",
+              "pduIndex": 0,
+              "bwpId": "bwp-UL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "RNTI": 702,
+              "firstTxPort": 0,
+              "FormatType": 0,
+              "prbStart": 0,
+              "prbSize": 10,
+              "rbBitmap": "000000100000000010000000001000000000100000000010000000001000000000100000000010000000001000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "StartSymbolIndex": 13,
+              "NrOfSymbols": 1,
+              "freqHopFlag": false,
+              "secondHopPRB": 0,
+              "groupHopFlag": false,
+              "sequenceHopFlag": false,
+              "hoppingId": 333,
+              "InitialCyclicShift": 0,
+              "dataScramblingId": 0,
+              "DmrsScramblingId": 0,
+              "TimeDomainOccIdx": 0,
+              "PreDftOccIdx": 0,
+              "PreDftOccLen": 0,
+              "AddDmrsFlag": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "maxCodeRate": 0,
+              "SrBitLen": 0,
+              "BitLenHarq": 1,
+              "BitLenCsiPart1": 0,
+              "BitLenCsiPart2": 0,
+              "srPayload": null,
+              "harqPayload": null,
+              "csiPart1Payload": null,
+              "csiPart2Payload": null,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PUCCH",
+              "pduIndex": 1,
+              "bwpId": "bwp-UL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "RNTI": 703,
+              "firstTxPort": 0,
+              "FormatType": 1,
+              "prbStart": 0,
+              "prbSize": 10,
+              "rbBitmap": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000001000000000100000000010000000001000000000100000000010000000001000000000100000000010000",
+              "StartSymbolIndex": 0,
+              "NrOfSymbols": 14,
+              "freqHopFlag": false,
+              "secondHopPRB": 0,
+              "groupHopFlag": true,
+              "sequenceHopFlag": false,
+              "hoppingId": 333,
+              "InitialCyclicShift": 0,
+              "dataScramblingId": 0,
+              "DmrsScramblingId": 0,
+              "TimeDomainOccIdx": 0,
+              "PreDftOccIdx": 0,
+              "PreDftOccLen": 0,
+              "AddDmrsFlag": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "maxCodeRate": 0,
+              "SrBitLen": 0,
+              "BitLenHarq": 1,
+              "BitLenCsiPart1": 0,
+              "BitLenCsiPart2": 0,
+              "srPayload": null,
+              "harqPayload": null,
+              "csiPart1Payload": null,
+              "csiPart2Payload": null,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 4,
+        "absoluteSlot": 4,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 1,
+          "pdus": [
+            {
+              "pduType": "PUCCH",
+              "pduIndex": 0,
+              "bwpId": "bwp-UL",
+              "BWPStart": 0,
+              "BWPSize": 216,
+              "SubcarrierSpacing": 15,
+              "CyclicPrefix": "normal",
+              "RNTI": 704,
+              "firstTxPort": 0,
+              "FormatType": 3,
+              "prbStart": 0,
+              "prbSize": 20,
+              "rbBitmap": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100001000010000100001000010000100001000010000100001000010000100001000010000100001000010000100001000000",
+              "StartSymbolIndex": 0,
+              "NrOfSymbols": 14,
+              "freqHopFlag": false,
+              "secondHopPRB": 0,
+              "groupHopFlag": false,
+              "sequenceHopFlag": false,
+              "hoppingId": 333,
+              "InitialCyclicShift": 0,
+              "dataScramblingId": 333,
+              "DmrsScramblingId": 0,
+              "TimeDomainOccIdx": 0,
+              "PreDftOccIdx": 0,
+              "PreDftOccLen": 0,
+              "AddDmrsFlag": false,
+              "pi2Bpsk": false,
+              "lowPaprDmrs": false,
+              "maxCodeRate": 0.08,
+              "SrBitLen": 0,
+              "BitLenHarq": 300,
+              "BitLenCsiPart1": 0,
+              "BitLenCsiPart2": 0,
+              "srPayload": null,
+              "harqPayload": null,
+              "csiPart1Payload": null,
+              "csiPart2Payload": null,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 5,
+        "absoluteSlot": 5,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 6,
+        "absoluteSlot": 6,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 7,
+        "absoluteSlot": 7,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 8,
+        "absoluteSlot": 8,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 9,
+        "absoluteSlot": 9,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 6,
+          "pdus": [
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 113,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 4,
+              "timeOccasion": 1,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 4,
+              "timeOccasion": 1,
+              "numRa": 1,
+              "rbStart": 113,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 8,
+              "timeOccasion": 2,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 333,
+              "prachFormat": "A2",
+              "prachSubcarrierSpacing": 15,
+              "prachSequenceLength": 1151,
+              "prachStartSymbol": 8,
+              "timeOccasion": 2,
+              "numRa": 1,
+              "rbStart": 113,
+              "rbSize": 96,
+              "rootSequenceIndex": 77,
+              "numCs": 3,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 9,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1102 @@
+{
+  "$schema": "geniq.waveform",
+  "schemaVersion": "2.2.0",
+  "generator": {
+    "name": "geniq"
+  },
+  "waveform": {
+    "config": {
+      "id": "wf-1",
+      "name": "PRACH formats A1 and B1",
+      "duplexMode": "TDD",
+      "mu": 1,
+      "cyclicPrefix": "normal",
+      "bandwidthMHz": 20,
+      "nRB": 51,
+      "pci": 321,
+      "carrierFreqMHz": 2140,
+      "offsetToCarrier": 5,
+      "ssbPowerDbm": 20,
+      "pointAMHz": 2129.02,
+      "tddPattern": {
+        "periodicityMs": 2.5,
+        "nrofDownlinkSlots": 3,
+        "nrofDownlinkSymbols": 10,
+        "nrofUplinkSlots": 1,
+        "nrofUplinkSymbols": 2
+      },
+      "uplinkFreqMHz": 1950
+    },
+    "bwps": [
+      {
+        "id": "bwp-1",
+        "label": "Initial DL BWP",
+        "link": "DL",
+        "startRb": 0,
+        "numRb": 51,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      },
+      {
+        "id": "bwp-2",
+        "label": "Initial UL BWP",
+        "link": "UL",
+        "startRb": 0,
+        "numRb": 51,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      }
+    ],
+    "coresets": [],
+    "slots": [
+      {
+        "id": "slot-11",
+        "index": 0,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-12",
+        "index": 1,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-13",
+        "index": 2,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-14",
+        "index": 3,
+        "direction": "S",
+        "allocations": []
+      },
+      {
+        "id": "slot-15",
+        "index": 4,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-16",
+        "index": 5,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-17",
+        "index": 6,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-18",
+        "index": 7,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-19",
+        "index": 8,
+        "direction": "S",
+        "allocations": []
+      },
+      {
+        "id": "slot-20",
+        "index": 9,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-21",
+        "index": 10,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-22",
+        "index": 11,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-23",
+        "index": 12,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-24",
+        "index": 13,
+        "direction": "S",
+        "allocations": []
+      },
+      {
+        "id": "slot-25",
+        "index": 14,
+        "direction": "U",
+        "allocations": []
+      },
+      {
+        "id": "slot-26",
+        "index": 15,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-27",
+        "index": 16,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-28",
+        "index": 17,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-29",
+        "index": 18,
+        "direction": "S",
+        "allocations": []
+      },
+      {
+        "id": "slot-30",
+        "index": 19,
+        "direction": "U",
+        "allocations": []
+      }
+    ],
+    "ssb": {
+      "enabled": false,
+      "periodicityMs": 20,
+      "ssbCase": "C",
+      "startRb": 15,
+      "betaPssDb": 0,
+      "kSsb": 0
+    },
+    "si": {
+      "sib1": {
+        "enabled": false,
+        "coreset0": {
+          "muxPattern": 1,
+          "nSymb": 2,
+          "nRb": 24,
+          "rbOffset": 0
+        },
+        "searchSpace0": {
+          "O": 2,
+          "M": 1,
+          "firstSymbol": 0,
+          "nSlots": 1
+        },
+        "settings": {
+          "mcc": "001",
+          "mnc": "01",
+          "trackingAreaCode": 1,
+          "cellIdentity": 1,
+          "minLevelDbm": -140,
+          "pagingCycle": 128,
+          "pagingFrames": "oneT",
+          "pagingOccasions": 1,
+          "pucchResource": 0,
+          "preamblePowerDbm": -100,
+          "semiStaticPeriodMs": 10
+        },
+        "content": {
+          "sib": "SIB1",
+          "dataHex": ""
+        },
+        "template": {
+          "slotOffsetInWindow": 0,
+          "pdcch": {
+            "aggregationLevel": 4
+          },
+          "pdsch": {
+            "startRb": 0,
+            "numRb": 24,
+            "mcs": 5,
+            "mcsTable": "64QAM"
+          }
+        },
+        "overrides": {}
+      },
+      "messages": []
+    },
+    "prach": {
+      "enabled": true,
+      "configurationIndex": 219,
+      "scsKhz": 30,
+      "sequenceLength": 139,
+      "msg1FrequencyStart": 2,
+      "msg1Fdm": 4,
+      "rootSequenceIndex": 137,
+      "zeroCorrelationZoneConfig": 11,
+      "restrictedSetConfig": "unrestricted",
+      "preambleIndex": 20,
+      "powerControlOffsetSsDb": 0,
+      "preambles": {
+        "19.0.1": 0,
+        "19.2.3": 63,
+        "19.5.0": 41
+      }
+    }
+  },
+  "fapi": {
+    "cellConfig": {
+      "physCellId": 321,
+      "duplexMode": "TDD",
+      "SubcarrierSpacing": 30,
+      "mu": 1,
+      "CyclicPrefix": "normal",
+      "carrierBandwidthRb": 51,
+      "carrierBandwidthMHz": 20,
+      "absoluteFrequencyPointAMHz": 2129.02,
+      "offsetToCarrier": 5,
+      "carrierCentreFrequencyMHz": 2140,
+      "dmrsTypeAPosition": 2,
+      "ssPbchBlockPowerDbm": 20,
+      "tddPattern": {
+        "periodicityMs": 2.5,
+        "nrofDownlinkSlots": 3,
+        "nrofDownlinkSymbols": 10,
+        "nrofUplinkSlots": 1,
+        "nrofUplinkSymbols": 2
+      },
+      "ssbConfig": {
+        "enabled": false,
+        "ssbPeriodicityMs": 20,
+        "ssbCase": "C",
+        "Lmax": 8,
+        "ssbSubcarrierSpacing": 30,
+        "SsbSubcarrierOffset": 0,
+        "ssbOffsetPointA": 40,
+        "betaPssDb": 0
+      },
+      "bwps": [
+        {
+          "bwpId": "bwp-1",
+          "label": "Initial DL BWP",
+          "link": "DL",
+          "BWPStart": 0,
+          "BWPSize": 51,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 13750,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "bwp-2",
+          "label": "Initial UL BWP",
+          "link": "UL",
+          "BWPStart": 0,
+          "BWPSize": 51,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 13750,
+          "isInitialBwp": true
+        }
+      ]
+    },
+    "slots": [
+      {
+        "SFN": 0,
+        "Slot": 0,
+        "absoluteSlot": 0,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 1,
+        "absoluteSlot": 1,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 2,
+        "absoluteSlot": 2,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 3,
+        "absoluteSlot": 3,
+        "direction": "S",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 4,
+        "absoluteSlot": 4,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 5,
+        "absoluteSlot": 5,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 6,
+        "absoluteSlot": 6,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 7,
+        "absoluteSlot": 7,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 8,
+        "absoluteSlot": 8,
+        "direction": "S",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 9,
+        "absoluteSlot": 9,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 10,
+        "absoluteSlot": 10,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 11,
+        "absoluteSlot": 11,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 12,
+        "absoluteSlot": 12,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 13,
+        "absoluteSlot": 13,
+        "direction": "S",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 14,
+        "absoluteSlot": 14,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 15,
+        "absoluteSlot": 15,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 16,
+        "absoluteSlot": 16,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 17,
+        "absoluteSlot": 17,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 18,
+        "absoluteSlot": 18,
+        "direction": "S",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 19,
+        "absoluteSlot": 19,
+        "direction": "U",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 24,
+          "pdus": [
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 16,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 16,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 0,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 16,
+              "timeOccasion": 0,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 16,
+              "timeOccasion": 0,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 18,
+              "timeOccasion": 1,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 18,
+              "timeOccasion": 1,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 18,
+              "timeOccasion": 1,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 18,
+              "timeOccasion": 1,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 20,
+              "timeOccasion": 2,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 20,
+              "timeOccasion": 2,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 20,
+              "timeOccasion": 2,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 20,
+              "timeOccasion": 2,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 63,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 22,
+              "timeOccasion": 3,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 22,
+              "timeOccasion": 3,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 22,
+              "timeOccasion": 3,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 22,
+              "timeOccasion": 3,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 24,
+              "timeOccasion": 4,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 24,
+              "timeOccasion": 4,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 24,
+              "timeOccasion": 4,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "A1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 24,
+              "timeOccasion": 4,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 26,
+              "timeOccasion": 5,
+              "numRa": 0,
+              "rbStart": 2,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 41,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 26,
+              "timeOccasion": 5,
+              "numRa": 1,
+              "rbStart": 14,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 26,
+              "timeOccasion": 5,
+              "numRa": 2,
+              "rbStart": 26,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B1",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 26,
+              "timeOccasion": 5,
+              "numRa": 3,
+              "rbStart": 38,
+              "rbSize": 12,
+              "rootSequenceIndex": 137,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      }
+    ]
+  }
+}

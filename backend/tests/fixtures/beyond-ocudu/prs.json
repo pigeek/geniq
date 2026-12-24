@@ -1,0 +1,348 @@
+{
+  "$schema": "geniq.waveform",
+  "schemaVersion": "2.2.0",
+  "generator": {
+    "name": "geniq"
+  },
+  "waveform": {
+    "config": {
+      "id": "wf-1",
+      "name": "PRS around SSB",
+      "duplexMode": "FDD",
+      "mu": 1,
+      "cyclicPrefix": "normal",
+      "bandwidthMHz": 20,
+      "nRB": 51,
+      "pci": 321,
+      "carrierFreqMHz": 2140,
+      "offsetToCarrier": 5,
+      "ssbPowerDbm": 20,
+      "pointAMHz": 2129.02,
+      "tddPattern": {
+        "periodicityMs": 2.5,
+        "nrofDownlinkSlots": 3,
+        "nrofDownlinkSymbols": 10,
+        "nrofUplinkSlots": 1,
+        "nrofUplinkSymbols": 2
+      }
+    },
+    "bwps": [
+      {
+        "id": "bwp-1",
+        "label": "Initial DL BWP",
+        "link": "DL",
+        "startRb": 0,
+        "numRb": 51,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      },
+      {
+        "id": "bwp-2",
+        "label": "Initial UL BWP",
+        "link": "UL",
+        "startRb": 0,
+        "numRb": 51,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      }
+    ],
+    "coresets": [],
+    "slots": [
+      {
+        "id": "slot-11",
+        "index": 0,
+        "direction": "D",
+        "allocations": [
+          {
+            "id": "alloc-23",
+            "type": "PRS",
+            "bwpId": "bwp-1",
+            "startSymbol": 1,
+            "numSymbols": 12,
+            "startRb": 27,
+            "numRb": 24,
+            "params": {
+              "prsResourceId": 0,
+              "prsResourceSetId": 0,
+              "combSize": 6,
+              "combOffset": 5,
+              "sequenceId": 3000,
+              "powerControlOffsetSsDb": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "slot-12",
+        "index": 1,
+        "direction": "D",
+        "allocations": [
+          {
+            "id": "alloc-26",
+            "type": "PRS",
+            "bwpId": "bwp-1",
+            "startSymbol": 2,
+            "numSymbols": 12,
+            "startRb": 3,
+            "numRb": 44,
+            "params": {
+              "prsResourceId": 0,
+              "prsResourceSetId": 0,
+              "combSize": 2,
+              "combOffset": 1,
+              "sequenceId": 12,
+              "powerControlOffsetSsDb": 0
+            }
+          }
+        ]
+      }
+    ],
+    "ssb": {
+      "enabled": true,
+      "periodicityMs": 20,
+      "ssbCase": "C",
+      "startRb": 2,
+      "betaPssDb": 0,
+      "kSsb": 0
+    },
+    "si": {
+      "sib1": {
+        "enabled": false,
+        "coreset0": {
+          "muxPattern": 1,
+          "nSymb": 2,
+          "nRb": 24,
+          "rbOffset": 0
+        },
+        "searchSpace0": {
+          "O": 2,
+          "M": 1,
+          "firstSymbol": 0,
+          "nSlots": 1
+        },
+        "settings": {
+          "mcc": "001",
+          "mnc": "01",
+          "trackingAreaCode": 1,
+          "cellIdentity": 1,
+          "minLevelDbm": -140,
+          "pagingCycle": 128,
+          "pagingFrames": "oneT",
+          "pagingOccasions": 1,
+          "pucchResource": 0,
+          "preamblePowerDbm": -100,
+          "semiStaticPeriodMs": 10
+        },
+        "content": {
+          "sib": "SIB1",
+          "dataHex": ""
+        },
+        "template": {
+          "slotOffsetInWindow": 0,
+          "pdcch": {
+            "aggregationLevel": 4
+          },
+          "pdsch": {
+            "startRb": 0,
+            "numRb": 24,
+            "mcs": 5,
+            "mcsTable": "64QAM"
+          }
+        },
+        "overrides": {}
+      },
+      "messages": []
+    },
+    "prach": {
+      "enabled": false,
+      "configurationIndex": 159,
+      "scsKhz": 30,
+      "sequenceLength": 139,
+      "msg1FrequencyStart": 0,
+      "msg1Fdm": 1,
+      "rootSequenceIndex": 0,
+      "zeroCorrelationZoneConfig": 0,
+      "restrictedSetConfig": "unrestricted",
+      "preambleIndex": 0,
+      "powerControlOffsetSsDb": 0
+    }
+  },
+  "fapi": {
+    "cellConfig": {
+      "physCellId": 321,
+      "duplexMode": "FDD",
+      "SubcarrierSpacing": 30,
+      "mu": 1,
+      "CyclicPrefix": "normal",
+      "carrierBandwidthRb": 51,
+      "carrierBandwidthMHz": 20,
+      "absoluteFrequencyPointAMHz": 2129.02,
+      "offsetToCarrier": 5,
+      "carrierCentreFrequencyMHz": 2140,
+      "dmrsTypeAPosition": 2,
+      "ssPbchBlockPowerDbm": 20,
+      "ssbConfig": {
+        "enabled": true,
+        "ssbPeriodicityMs": 20,
+        "ssbCase": "C",
+        "Lmax": 4,
+        "ssbSubcarrierSpacing": 30,
+        "SsbSubcarrierOffset": 0,
+        "ssbOffsetPointA": 14,
+        "betaPssDb": 0
+      },
+      "bwps": [
+        {
+          "bwpId": "bwp-1",
+          "label": "Initial DL BWP",
+          "link": "DL",
+          "BWPStart": 0,
+          "BWPSize": 51,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 13750,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "bwp-2",
+          "label": "Initial UL BWP",
+          "link": "UL",
+          "BWPStart": 0,
+          "BWPSize": 51,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 13750,
+          "isInitialBwp": true
+        }
+      ]
+    },
+    "slots": [
+      {
+        "SFN": 0,
+        "Slot": 0,
+        "absoluteSlot": 0,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 3,
+          "pdus": [
+            {
+              "pduType": "PRS",
+              "bwpId": "bwp-1",
+              "SubcarrierSpacing": 30,
+              "CyclicPrefix": "normal",
+              "StartRB": 27,
+              "NrOfRBs": 24,
+              "StartSymbolIndex": 1,
+              "NrOfSymbols": 12,
+              "symbPos": "01000011000010",
+              "CombSize": 6,
+              "CombOffset": 5,
+              "SequenceId": 3000,
+              "prsResourceId": 0,
+              "prsResourceSetId": 0,
+              "powerControlOffsetSSDb": 0
+            },
+            {
+              "pduType": "SSB",
+              "PhysCellId": 321,
+              "BetaPssDb": 0,
+              "SsbBlockIndex": 0,
+              "SsbSubcarrierOffset": 0,
+              "ssbOffsetPointA": 14,
+              "StartSymbolIndex": 2,
+              "NrOfSymbols": 4,
+              "ssbSubcarrierSpacing": 30,
+              "rbStart": 2,
+              "rbSize": 20
+            },
+            {
+              "pduType": "SSB",
+              "PhysCellId": 321,
+              "BetaPssDb": 0,
+              "SsbBlockIndex": 1,
+              "SsbSubcarrierOffset": 0,
+              "ssbOffsetPointA": 14,
+              "StartSymbolIndex": 8,
+              "NrOfSymbols": 4,
+              "ssbSubcarrierSpacing": 30,
+              "rbStart": 2,
+              "rbSize": 20
+            }
+          ]
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 1,
+        "absoluteSlot": 1,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 3,
+          "pdus": [
+            {
+              "pduType": "PRS",
+              "bwpId": "bwp-1",
+              "SubcarrierSpacing": 30,
+              "CyclicPrefix": "normal",
+              "StartRB": 3,
+              "NrOfRBs": 44,
+              "StartSymbolIndex": 2,
+              "NrOfSymbols": 12,
+              "symbPos": "00000011000011",
+              "CombSize": 2,
+              "CombOffset": 1,
+              "SequenceId": 12,
+              "prsResourceId": 0,
+              "prsResourceSetId": 0,
+              "powerControlOffsetSSDb": 0
+            },
+            {
+              "pduType": "SSB",
+              "PhysCellId": 321,
+              "BetaPssDb": 0,
+              "SsbBlockIndex": 2,
+              "SsbSubcarrierOffset": 0,
+              "ssbOffsetPointA": 14,
+              "StartSymbolIndex": 2,
+              "NrOfSymbols": 4,
+              "ssbSubcarrierSpacing": 30,
+              "rbStart": 2,
+              "rbSize": 20
+            },
+            {
+              "pduType": "SSB",
+              "PhysCellId": 321,
+              "BetaPssDb": 0,
+              "SsbBlockIndex": 3,
+              "SsbSubcarrierOffset": 0,
+              "ssbOffsetPointA": 14,
+              "StartSymbolIndex": 8,
+              "NrOfSymbols": 4,
+              "ssbSubcarrierSpacing": 30,
+              "rbStart": 2,
+              "rbSize": 20
+            }
+          ]
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Read by Cloudflare. Set no cache time for /assets/: it would also apply to "not found", and browsers would keep that
+# (docs/design/browser-generator.md).
+
+# The generator can only write files on a page that came over HTTPS.
+/*
+  X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31556952

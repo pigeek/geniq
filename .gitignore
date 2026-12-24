@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.wrangler/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript incremental build state
+*.tsbuildinfo
+
+# Playwright MCP session artifacts (screenshots, console logs, snapshots)
+.playwright-mcp/
+
+# Python backend
+backend/build/
+backend/.venv/
+__pycache__/
+backend/.pytest_cache/
+*.egg-info/
+
+# Rust decoder (rx/)
+rx/target/
+
+# Rust generator (tx/) and its build for the browser
+tx/target/
+src/generator/*.wasm

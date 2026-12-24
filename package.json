@@ -1,0 +1,42 @@
+{
+  "name": "geniq",
+  "description": "A 5G NR signal generator that runs in the browser: O-RAN fronthaul captures, IQ samples and FAPI messages",
+  "homepage": "https://geniq.021forge.com",
+  "repository": "github:pigeek/geniq",
+  "license": "MIT",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "wasm": "node scripts/build-wasm.mjs",
+    "predev": "npm run wasm",
+    "dev": "vite",
+    "prebuild": "npm run wasm",
+    "build": "tsc -b && vite build",
+    "licenses": "node scripts/third-party-licenses.mjs",
+    "predeploy": "npm run licenses && npm run build",
+    "deploy": "node scripts/publish.mjs",
+    "check": "node scripts/check.mjs",
+    "lint": "oxlint",
+    "pretest": "npm run wasm",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fixtures": "vite-node scripts/export-fixtures.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0",
+    "vite-node": "^6.0.0",
+    "vitest": "^4.1.10"
+  }
+}

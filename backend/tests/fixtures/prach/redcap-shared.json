@@ -1,0 +1,492 @@
+{
+  "$schema": "geniq.waveform",
+  "schemaVersion": "2.2.0",
+  "generator": {
+    "name": "geniq"
+  },
+  "waveform": {
+    "config": {
+      "id": "wf-1",
+      "name": "PRACH occasions that RedCap devices share",
+      "duplexMode": "FDD",
+      "mu": 1,
+      "cyclicPrefix": "normal",
+      "bandwidthMHz": 40,
+      "nRB": 106,
+      "pci": 321,
+      "carrierFreqMHz": 2140,
+      "offsetToCarrier": 5,
+      "ssbPowerDbm": 20,
+      "pointAMHz": 2119.12,
+      "tddPattern": {
+        "periodicityMs": 2.5,
+        "nrofDownlinkSlots": 3,
+        "nrofDownlinkSymbols": 10,
+        "nrofUplinkSlots": 1,
+        "nrofUplinkSymbols": 2
+      },
+      "uplinkFreqMHz": 1950,
+      "redCap": {
+        "rntis": [
+          300
+        ],
+        "prach": {
+          "enabled": true,
+          "configurationIndex": 209,
+          "scsKhz": 30,
+          "sequenceLength": 139,
+          "msg1FrequencyStart": 0,
+          "msg1Fdm": 2,
+          "rootSequenceIndex": 5,
+          "zeroCorrelationZoneConfig": 11,
+          "restrictedSetConfig": "unrestricted",
+          "preambleIndex": 45,
+          "powerControlOffsetSsDb": -3,
+          "preambles": {
+            "3.0.0": 58
+          }
+        }
+      }
+    },
+    "bwps": [
+      {
+        "id": "bwp-1",
+        "label": "Initial DL BWP",
+        "link": "DL",
+        "startRb": 0,
+        "numRb": 106,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      },
+      {
+        "id": "bwp-2",
+        "label": "Initial UL BWP",
+        "link": "UL",
+        "startRb": 0,
+        "numRb": 106,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": true
+      },
+      {
+        "id": "DL-R0",
+        "label": "DL-R0",
+        "link": "DL",
+        "startRb": 43,
+        "numRb": 24,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": false,
+        "isRedCapInitial": true
+      },
+      {
+        "id": "UL-R0",
+        "label": "UL-R0",
+        "link": "UL",
+        "startRb": 43,
+        "numRb": 24,
+        "mu": 1,
+        "cyclicPrefix": "normal",
+        "isInitial": false,
+        "isRedCapInitial": true
+      }
+    ],
+    "coresets": [],
+    "slots": [
+      {
+        "id": "slot-11",
+        "index": 0,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-12",
+        "index": 1,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-13",
+        "index": 2,
+        "direction": "D",
+        "allocations": []
+      },
+      {
+        "id": "slot-14",
+        "index": 3,
+        "direction": "D",
+        "allocations": []
+      }
+    ],
+    "ssb": {
+      "enabled": false,
+      "periodicityMs": 20,
+      "ssbCase": "C",
+      "startRb": 15,
+      "betaPssDb": 0,
+      "kSsb": 0
+    },
+    "si": {
+      "sib1": {
+        "enabled": false,
+        "coreset0": {
+          "muxPattern": 1,
+          "nSymb": 2,
+          "nRb": 24,
+          "rbOffset": 0
+        },
+        "searchSpace0": {
+          "O": 2,
+          "M": 1,
+          "firstSymbol": 0,
+          "nSlots": 1
+        },
+        "settings": {
+          "mcc": "001",
+          "mnc": "01",
+          "trackingAreaCode": 1,
+          "cellIdentity": 1,
+          "minLevelDbm": -140,
+          "pagingCycle": 128,
+          "pagingFrames": "oneT",
+          "pagingOccasions": 1,
+          "pucchResource": 0,
+          "preamblePowerDbm": -100,
+          "semiStaticPeriodMs": 10
+        },
+        "content": {
+          "sib": "SIB1",
+          "dataHex": ""
+        },
+        "template": {
+          "slotOffsetInWindow": 0,
+          "pdcch": {
+            "aggregationLevel": 4
+          },
+          "pdsch": {
+            "startRb": 0,
+            "numRb": 24,
+            "mcs": 5,
+            "mcsTable": "64QAM"
+          }
+        },
+        "overrides": {}
+      },
+      "messages": []
+    },
+    "prach": {
+      "enabled": true,
+      "configurationIndex": 209,
+      "scsKhz": 30,
+      "sequenceLength": 139,
+      "msg1FrequencyStart": 31,
+      "msg1Fdm": 2,
+      "rootSequenceIndex": 5,
+      "zeroCorrelationZoneConfig": 11,
+      "restrictedSetConfig": "unrestricted",
+      "preambleIndex": 20,
+      "powerControlOffsetSsDb": 0,
+      "preambles": {
+        "3.0.1": 7
+      }
+    }
+  },
+  "fapi": {
+    "cellConfig": {
+      "physCellId": 321,
+      "duplexMode": "FDD",
+      "SubcarrierSpacing": 30,
+      "mu": 1,
+      "CyclicPrefix": "normal",
+      "carrierBandwidthRb": 106,
+      "carrierBandwidthMHz": 40,
+      "absoluteFrequencyPointAMHz": 2119.12,
+      "offsetToCarrier": 5,
+      "carrierCentreFrequencyMHz": 2140,
+      "uplinkCarrierCentreFrequencyMHz": 1950,
+      "dmrsTypeAPosition": 2,
+      "ssPbchBlockPowerDbm": 20,
+      "ssbConfig": {
+        "enabled": false,
+        "ssbPeriodicityMs": 20,
+        "ssbCase": "C",
+        "Lmax": 4,
+        "ssbSubcarrierSpacing": 30,
+        "SsbSubcarrierOffset": 0,
+        "ssbOffsetPointA": 40,
+        "betaPssDb": 0
+      },
+      "bwps": [
+        {
+          "bwpId": "bwp-1",
+          "label": "Initial DL BWP",
+          "link": "DL",
+          "BWPStart": 0,
+          "BWPSize": 106,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 28875,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "bwp-2",
+          "label": "Initial UL BWP",
+          "link": "UL",
+          "BWPStart": 0,
+          "BWPSize": 106,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 28875,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "DL-R0",
+          "label": "DL-R0",
+          "link": "DL",
+          "BWPStart": 43,
+          "BWPSize": 24,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 6368,
+          "isInitialBwp": true
+        },
+        {
+          "bwpId": "UL-R0",
+          "label": "UL-R0",
+          "link": "UL",
+          "BWPStart": 43,
+          "BWPSize": 24,
+          "SubcarrierSpacing": 30,
+          "CyclicPrefix": "normal",
+          "locationAndBandwidth": 6368,
+          "isInitialBwp": true
+        }
+      ]
+    },
+    "slots": [
+      {
+        "SFN": 0,
+        "Slot": 0,
+        "absoluteSlot": 0,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 1,
+        "absoluteSlot": 1,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 2,
+        "absoluteSlot": 2,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 4,
+          "pdus": [
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 31,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 43,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachResConfigIndex": 1,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 43,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 45,
+              "powerControlOffsetSSDb": -3,
+              "epreDbm": 17
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachResConfigIndex": 1,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 0,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 55,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 45,
+              "powerControlOffsetSSDb": -3,
+              "epreDbm": 17
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      },
+      {
+        "SFN": 0,
+        "Slot": 3,
+        "absoluteSlot": 3,
+        "direction": "D",
+        "dlTti": {
+          "nPDUs": 0,
+          "pdus": []
+        },
+        "ulTti": {
+          "nPDUs": 4,
+          "pdus": [
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 14,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 31,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 20,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 14,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 43,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 7,
+              "powerControlOffsetSSDb": 0,
+              "epreDbm": 20
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachResConfigIndex": 1,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 14,
+              "timeOccasion": 0,
+              "numRa": 0,
+              "rbStart": 43,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 58,
+              "powerControlOffsetSSDb": -3,
+              "epreDbm": 17
+            },
+            {
+              "pduType": "PRACH",
+              "physCellId": 321,
+              "prachResConfigIndex": 1,
+              "prachFormat": "B4",
+              "prachSubcarrierSpacing": 30,
+              "prachSequenceLength": 139,
+              "prachStartSymbol": 14,
+              "timeOccasion": 0,
+              "numRa": 1,
+              "rbStart": 55,
+              "rbSize": 12,
+              "rootSequenceIndex": 5,
+              "numCs": 11,
+              "restrictedSetConfig": "unrestricted",
+              "preambleIndex": 45,
+              "powerControlOffsetSSDb": -3,
+              "epreDbm": 17
+            }
+          ]
+        },
+        "txData": {
+          "nPDUs": 0,
+          "pdus": []
+        }
+      }
+    ]
+  }
+}

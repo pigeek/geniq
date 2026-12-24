@@ -1,0 +1,4 @@
+# One compiler everywhere, so that the generator on the site is the one that was tested. The Dockerfiles name the same.
+[toolchain]
+channel = "1.97.1"
+targets = ["wasm32-unknown-unknown"]

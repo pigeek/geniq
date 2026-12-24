@@ -1,0 +1,25 @@
+[package]
+name = "geniq-tx"
+version = "0.1.0"
+edition = "2021"
+description = "5G NR signal generator: a waveform document in, FAPI, O-RAN fronthaul and IQ out. Runs natively and as WebAssembly"
+license = "MIT"
+
+[lib]
+name = "geniq_tx"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+num-complex = "0.4"
+rustfft = "6"
+# preserve_order: the FAPI artifact keeps `nrofCandidates` in document order.
+# raw_value: slots stay text until they are generated.
+serde_json = { version = "1", features = ["preserve_order", "raw_value"] }
+serde = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"

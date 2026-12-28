@@ -96,7 +96,7 @@ to the page that is there, and once every server has them, the new page. If the 
 stay until the next time. So whoever comes gets the old version or the new one, and never a page without its
 files.
 
-**Visits.** The public site counts them with Cloudflare Web Analytics, which sets no cookies, and says so on its start page. The
+**Visits.** The public site counts them with Cloudflare Web Analytics. The
 script is only in a build with `VITE_WEB_ANALYTICS_TOKEN`, which the action takes from the repository's variable
 `WEB_ANALYTICS_TOKEN`. Do not let Cloudflare add the script by itself ("automatic setup"): that is for the whole domain, and
 `scripts/publish.mjs` would find that the live page is not the one that was built.

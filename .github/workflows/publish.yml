@@ -33,6 +33,8 @@ jobs:
       - run: npm run check
       - run: npm run licenses
       - run: npm run build
+        env:
+          VITE_WEB_ANALYTICS_TOKEN: ${{ vars.WEB_ANALYTICS_TOKEN }}
       # Only this step gets the token.
       - run: node scripts/publish.mjs
         env:

@@ -1532,6 +1532,7 @@ select.prop-input.invalid {
 .landing-inner .landing-legal {
   margin: 32px 0 0;
   font-size: 12px;
+  color: var(--muted);
 }
 .landing-legal a {
   color: var(--muted);

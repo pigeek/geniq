@@ -4,7 +4,7 @@
 
 Design a 5G NR signal slot by slot on a resource grid, and generate it as files: an O-RAN fronthaul capture, IQ samples or
 FAPI messages. There is nothing to install and no server behind it. The editor and the generator both run on your computer,
-and what you design is not uploaded.
+and what you design is not uploaded. The site counts its visits, without cookies; a copy that you build yourself does not.
 
 ![The editor with one slot of a 40 MHz cell](docs/images/editor.png)
 

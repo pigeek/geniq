@@ -82,7 +82,6 @@ function NeedsComputer() {
 function Legal() {
   return (
     <p className="landing-legal">
-      {import.meta.env.VITE_WEB_ANALYTICS_TOKEN && "Visits are counted, without cookies. Your waveforms stay in this browser. "}
       <a href="/third-party-licenses.txt">Third-party licences</a>
     </p>
   );
